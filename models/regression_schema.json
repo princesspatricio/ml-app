@@ -1,0 +1,70 @@
+{
+  "target": "daily_sales",
+  "topic": {
+    "emoji": "\ud83d\uded2",
+    "short": "Store Sales",
+    "title": "Daily Store Sales Forecaster",
+    "subtitle": "Forecast a store's daily sales from traffic, price and promotions.",
+    "dataset": "Practice point-of-sale data (synthetic)",
+    "result_label": "Predicted daily sales",
+    "prefix": "",
+    "hints": {
+      "promotion": "Was there a promotion that day?"
+    }
+  },
+  "model_name": "Gradient Boosting",
+  "cv_results": {
+    "Linear Regression": 0.786238900093353,
+    "Random Forest": 0.8559853091073073,
+    "Gradient Boosting": 0.8877335982770779
+  },
+  "numeric": {
+    "promotion": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "is_int": true
+    },
+    "temperature": {
+      "min": 17.7,
+      "max": 41.7,
+      "median": 29.9,
+      "is_int": false
+    },
+    "foot_traffic": {
+      "min": 80.0,
+      "max": 599.0,
+      "median": 345.0,
+      "is_int": true
+    },
+    "avg_price": {
+      "min": 20.08,
+      "max": 149.92,
+      "median": 84.27000000000001,
+      "is_int": false
+    }
+  },
+  "categorical": {
+    "day_of_week": [
+      "Fri",
+      "Mon",
+      "Sat",
+      "Sun",
+      "Thu",
+      "Tue",
+      "Wed"
+    ],
+    "category": [
+      "Beverages",
+      "Groceries",
+      "Personal Care",
+      "Snacks"
+    ]
+  },
+  "metrics": {
+    "MAE": 556.7430292011835,
+    "MSE": 578769.4510430868,
+    "RMSE": 760.7689866464634,
+    "R2": 0.9505698373959883
+  }
+}

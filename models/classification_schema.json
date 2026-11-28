@@ -1,0 +1,72 @@
+{
+  "target": "will_return",
+  "topic": {
+    "emoji": "\ud83e\uddd1\u200d\ud83e\udd1d\u200d\ud83e\uddd1",
+    "short": "Customer Return",
+    "title": "Customer Return Predictor",
+    "subtitle": "Will this customer come back to buy again?",
+    "dataset": "Practice customer data (synthetic)",
+    "positive_is_good": true,
+    "yes_text": "Likely to RETURN",
+    "no_text": "Unlikely to return",
+    "hints": {}
+  },
+  "positive_label": "Yes",
+  "model_name": "Logistic Regression",
+  "cv_results": {
+    "Logistic Regression": 0.875,
+    "Random Forest": 0.8375,
+    "Gradient Boosting": 0.8375
+  },
+  "classes": [
+    "No",
+    "Yes"
+  ],
+  "numeric": {
+    "age": {
+      "min": 18.0,
+      "max": 69.0,
+      "median": 44.0,
+      "is_int": true
+    },
+    "visits_per_month": {
+      "min": 0.0,
+      "max": 14.0,
+      "median": 7.0,
+      "is_int": true
+    },
+    "avg_spend": {
+      "min": 103.17,
+      "max": 2984.34,
+      "median": 1576.96,
+      "is_int": false
+    },
+    "days_since_last_purchase": {
+      "min": 0.0,
+      "max": 119.0,
+      "median": 58.0,
+      "is_int": true
+    }
+  },
+  "categorical": {
+    "gender": [
+      "Female",
+      "Male"
+    ],
+    "membership": [
+      "Basic",
+      "Gold",
+      "Silver"
+    ],
+    "uses_app": [
+      "No",
+      "Yes"
+    ]
+  },
+  "metrics": {
+    "Accuracy": 0.875,
+    "Precision": 0.8787878787878788,
+    "Recall": 0.87,
+    "F1": 0.8743718592964824
+  }
+}
